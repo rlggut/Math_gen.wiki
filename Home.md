@@ -7,3 +7,5 @@ This app was create for children from 1 to 4 class and have classes of tasks.
 # Classification
 
 [Transfusions](https://github.com/rlggut/Math_gen/wiki/Transfusions)
+
+[Weighing](https://github.com/rlggut/Math_gen/wiki/Weighing)
