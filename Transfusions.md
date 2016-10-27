@@ -1,0 +1,3 @@
+![](https://habrastorage.org/files/c0f/64f/a52/c0f64fa52bb548b1aaddfb8a540e40ac.png)
+
+Goal is simple. Using three flasks to measure a certain amount of water. Thus it is possible to pour water from a source (top to bottom pour vessel, not to the eye) and drained into the drain entire bottle. The basic mechanics of the problem based on the transfusion of water from one vessel to another, pouring top.
