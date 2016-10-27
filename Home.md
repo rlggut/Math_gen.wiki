@@ -15,3 +15,5 @@ This app was create for children from 1 to 4 class and have classes of tasks.
 [Logic](https://github.com/rlggut/Math_gen/wiki/Logic)
 
 [Matches](https://github.com/rlggut/Math_gen/wiki/Matches)
+
+[Cryptex](https://github.com/rlggut/Math_gen/wiki/Cryptex)
