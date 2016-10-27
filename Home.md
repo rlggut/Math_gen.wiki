@@ -1,0 +1,5 @@
+Welcome to the Math_gen wiki!
+
+![](https://habrastorage.org/files/340/abb/9b2/340abb9b28c04c319a7622357f34bd7d.png)
+
+This app was create for children from 1 to 4 class
