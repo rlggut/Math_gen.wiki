@@ -11,3 +11,5 @@ This app was create for children from 1 to 4 class and have classes of tasks.
 [Weighing](https://github.com/rlggut/Math_gen/wiki/Weighing)
 
 [Boxes](https://github.com/rlggut/Math_gen/wiki/Boxes)
+
+[Logic](https://github.com/rlggut/Math_gen/wiki/Logic)
